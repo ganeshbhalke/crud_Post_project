@@ -128,9 +128,9 @@ col.innerHTML=`
 
 <div class="card-footer d-flex justify-content-between">
 
-<button class="btn btn-primary btn-sm">EDIT</button>
+<button class="btn btn-primary btn-sm" onclick="onEdit(this)">EDIT</button>
 
-<button class="btn btn-danger btn-sm">REMOVE</button>
+<button class="btn btn-danger btn-sm" onclick="onRemove(this)">REMOVE</button>
 
 </div>
 
